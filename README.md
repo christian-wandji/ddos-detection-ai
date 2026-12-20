@@ -73,7 +73,7 @@ HTTP floods are harder because each request looks legitimate.
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/ddos-detection-ai.git
+git clone https://github.com/christian-wandji/ddos-detection-ai.git
 cd ddos-detection-ai
 pip install -r requirements.txt
 
