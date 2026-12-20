@@ -1,0 +1,13 @@
+# Data and trained models are large / regenerable - don't commit them
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+predictions.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

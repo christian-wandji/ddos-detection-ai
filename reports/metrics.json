@@ -1,0 +1,56 @@
+{
+  "dataset": "data/flows.csv",
+  "n_flows": 99998,
+  "n_features": 14,
+  "random_forest": {
+    "per_class": {
+      "BENIGN": {
+        "precision": 0.9906927808352217,
+        "recall": 0.97928,
+        "f1-score": 0.9849533311876408,
+        "support": 12500.0
+      },
+      "HTTP_FLOOD": {
+        "precision": 0.939907192575406,
+        "recall": 0.972395583293327,
+        "f1-score": 0.9558754129306276,
+        "support": 4166.0
+      },
+      "SYN_FLOOD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4167.0
+      },
+      "UDP_FLOOD": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4167.0
+      },
+      "accuracy": 0.98504,
+      "macro avg": {
+        "precision": 0.9826499933526569,
+        "recall": 0.9879188958233318,
+        "f1-score": 0.9852071860295671,
+        "support": 25000.0
+      },
+      "weighted avg": {
+        "precision": 0.9853325249883765,
+        "recall": 0.98504,
+        "f1-score": 0.9851237444045802,
+        "support": 25000.0
+      }
+    },
+    "detection": {
+      "accuracy": 0.98504,
+      "attack_f1": 0.9851256761056315,
+      "false_positive_rate": 0.02072,
+      "missed_attack_rate": 0.0092
+    }
+  },
+  "isolation_forest": {
+    "accuracy": 0.83708,
+    "attack_f1": 0.8097529076556589
+  }
+}
